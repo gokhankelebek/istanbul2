@@ -240,7 +240,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
       {
         name: "Lahmacun",
         description:
-          "Crispy, stone oven thin crust topped with a savory, spiced blend of minced meat. Served traditional style with fresh parsley, sumac onions and lemon wedge for rolling",
+          "Great appetizer for sharing. Thin, crispy flatbread baked in a stone oven with spiced minced meat, served with fresh parsley, sumac onions and lemon.",
         price: "$15.95",
         image: "/images/LAHMACUN.webp",
       },
@@ -398,7 +398,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     id: "breakfast",
     title: "Breakfast",
     subtitle:
-      "Breakfast flavors from the Mediterranean — served 10 AM to 2 PM, exclusive to the Fremont location",
+      "Served daily from 10 AM to 2 PM at Fremont. Breakfast for one? Build your own with individual egg dishes and breakfast pastries.",
     image: "/images/2026-march/breakfast/turkish-breakfast-spread.webp",
     items: [
       {

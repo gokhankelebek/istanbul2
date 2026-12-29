@@ -93,7 +93,7 @@ const REASONS = [
   {
     Icon: Clock,
     title: "Kahvaltı to late-night pide",
-    body: "Turkish breakfast from 10 AM, döner and kebab plates all day, pide after a night out.",
+    body: "Turkish breakfast from 10 AM to 2 PM, döner and kebab plates all day, pide after a night out.",
   },
 ];
 

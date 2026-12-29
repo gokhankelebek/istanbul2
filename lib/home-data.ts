@@ -26,7 +26,7 @@ export const MOST_ORDERED: HomeDish[] = [
   },
   {
     name: "Lahmacun",
-    description: "Paper-thin crust, spiced minced meat, parsley and lemon to roll.",
+    description: "A shareable appetizer of crisp flatbread, spiced minced meat, parsley and lemon.",
     price: "$15.95",
     image: "/images/2026-march/food/lahmacun-pide-spread.webp",
     href: "/lahmacun",

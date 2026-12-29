@@ -14,7 +14,7 @@ import {
   Navigation,
   ExternalLink,
 } from "lucide-react";
-import { RESTAURANT, HOURS, LINKS } from "@/lib/constants";
+import { RESTAURANT, LINKS } from "@/lib/constants";
 import { MENU_CATEGORIES } from "@/lib/menu-data";
 import {
   BREAKFAST_STORY,
@@ -37,7 +37,7 @@ export default function BreakfastPageClient() {
 
       {/* ── HERO ── */}
       <PageHeader
-        badges={["Exclusive to Fremont Street", "Served from 10 AM"]}
+        badges={["Exclusive to Fremont Street", "10 AM – 2 PM"]}
         eyebrow="Kahvaltı · Turkish breakfast"
         title={<>The art of Turkish breakfast <span className="text-crimson">in Las Vegas</span></>}
         subtitle="A centuries-old morning ritual. Fresh cheeses, olives, honey, eggs and endless Turkish tea, now in Downtown Las Vegas."
@@ -137,7 +137,7 @@ export default function BreakfastPageClient() {
               The Breakfast Menu
             </h2>
             <p className="mt-4 text-cream/50 max-w-xl mx-auto">
-              Served daily from 10 AM — exclusively at our Fremont Street
+              Served daily from 10 AM to 2 PM — exclusively at our Fremont Street
               location
             </p>
           </motion.div>
@@ -405,13 +405,8 @@ export default function BreakfastPageClient() {
                       Breakfast Hours
                     </h3>
                     <p className="text-sm text-cream/60">
-                      Served daily from 10 AM
+                      Served daily from 10 AM to 2 PM
                     </p>
-                    {HOURS.map((h) => (
-                      <p key={h.days} className="text-xs text-cream/40 mt-1">
-                        {h.days}: {h.hours}
-                      </p>
-                    ))}
                   </div>
                 </div>
 

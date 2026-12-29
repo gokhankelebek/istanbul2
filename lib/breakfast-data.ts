@@ -34,7 +34,7 @@ export const BREAKFAST_FAQ = [
   {
     question: "Where can I get Turkish breakfast in Las Vegas?",
     answer:
-      "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Turkish breakfast (Kahvalti) daily from 10 AM. We are the only restaurant in Downtown Las Vegas offering a full traditional Turkish breakfast experience with fresh cheeses, olives, honey, kaymak, eggs, simit, and Turkish tea. 100% Zabiha Halal certified.",
+      "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Turkish breakfast (Kahvalti) daily from 10 AM to 2 PM. We are the only restaurant in Downtown Las Vegas offering a full traditional Turkish breakfast experience with fresh cheeses, olives, honey, kaymak, eggs, simit, and Turkish tea. 100% Zabiha Halal certified.",
   },
   {
     question: "What is included in a traditional Turkish breakfast?",
@@ -44,7 +44,7 @@ export const BREAKFAST_FAQ = [
   {
     question: "What time does Istanbul Mediterranean 2 serve breakfast?",
     answer:
-      "We serve breakfast daily starting at 10 AM. Our full hours are Sunday through Thursday 10 AM to 2 AM, and Friday through Saturday 10 AM to 5 AM. The Turkish breakfast menu is available throughout the day.",
+      "We serve breakfast daily from 10 AM to 2 PM.",
   },
   {
     question: "Is the Turkish breakfast halal?",
@@ -60,7 +60,7 @@ export const BREAKFAST_FAQ = [
     question:
       "How much is the Turkish Breakfast Feast for 2?",
     answer:
-      "The Turkish Breakfast Feast for 2 costs $49.95 for two people, including Turkish tea.",
+      "The Turkish Breakfast Feast for 2 costs $49.95 for two people, including Turkish tea. Breakfast for one? Build your own with individual egg dishes and breakfast pastries.",
   },
 ];
 
@@ -193,7 +193,7 @@ export const BREAKFAST_JSON_LD = {
           name: "Where can I get Turkish breakfast in Las Vegas?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Turkish breakfast (Kahvalti) daily from 10 AM. We are the only restaurant in Downtown Las Vegas offering a full traditional Turkish breakfast experience. 100% Zabiha Halal certified.",
+            text: "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Turkish breakfast (Kahvalti) daily from 10 AM to 2 PM. We are the only restaurant in Downtown Las Vegas offering a full traditional Turkish breakfast experience. 100% Zabiha Halal certified.",
           },
         },
         {
@@ -209,7 +209,7 @@ export const BREAKFAST_JSON_LD = {
           name: "What time does Istanbul Mediterranean 2 serve breakfast?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Breakfast is served daily starting at 10 AM. Full hours: Sunday-Thursday 10 AM to 2 AM, Friday-Saturday 10 AM to 5 AM.",
+            text: "We serve breakfast daily from 10 AM to 2 PM.",
           },
         },
         {
@@ -233,7 +233,7 @@ export const BREAKFAST_JSON_LD = {
           name: "How much is the Turkish Breakfast Feast for 2?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The Turkish Breakfast Feast for 2 costs $49.95 for two people, including Turkish tea.",
+            text: "The Turkish Breakfast Feast for 2 costs $49.95 for two people, including Turkish tea. Breakfast for one? Build your own with individual egg dishes and breakfast pastries.",
           },
         },
       ],

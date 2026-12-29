@@ -156,7 +156,7 @@ const lahmacun: DishPageData = {
   heroTitle: "Lahmacun",
   heroHighlight: "in Downtown Las Vegas",
   heroSubtitle:
-    "Paper-thin dough, seasoned minced meat, fresh herbs, a squeeze of lemon — the Turkish flatbread that puts pizza to shame.",
+    "Start your meal with a flatbread to share, baked crisp with seasoned minced meat and served with fresh herbs and lemon.",
   heroImage: "/images/2026-march/food/lahmacun-closeup.webp",
   heroImageAlt: "Freshly baked Lahmacun at Istanbul Mediterranean 2 on Fremont Street",
   heroCtaLabel: "See Our Menu",
@@ -191,7 +191,7 @@ const lahmacun: DishPageData = {
         {
           name: "Lahmacun",
           description:
-            "Crispy, stone oven thin crust topped with spiced minced meat. Served with fresh parsley, sumac onions and lemon wedge",
+            "Great appetizer for sharing. Thin, crispy flatbread with spiced minced meat, fresh parsley, sumac onions and lemon.",
           price: "$15.95",
         },
       ],
@@ -436,7 +436,7 @@ const pide: DishPageData = {
         { name: "Spinach & Cheese Pide", description: "Turkish flatbread topped with sauteed spinach and creamy cheese, baked fresh", price: "$19.95" },
         { name: "Sujuk & Cheese Pide", description: "Turkish flatbread topped with spicy sujuk sausage and melted cheese", price: "$19.95" },
         { name: "Doner & Cheese Pide", description: "Fan favorite — beef & lamb doner and melted cheese, baked fresh", price: "$19.95" },
-        { name: "Lahmacun", description: "Paper-thin flatbread with minced meat, tomatoes, peppers, herbs", price: "$15.95" },
+        { name: "Lahmacun", description: "A shareable appetizer of thin flatbread with minced meat, tomatoes, peppers and herbs", price: "$15.95" },
       ],
     },
   ],
@@ -767,7 +767,7 @@ const menemen: DishPageData = {
     {
       question: "Where can I get Menemen in Las Vegas?",
       answer:
-        "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Menemen for $14.95, prepared fresh and served sizzling. Available daily from 10 AM. 100% Zabiha Halal certified.",
+        "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Menemen for $14.95, prepared fresh and served sizzling. Available daily from 10 AM to 2 PM. 100% Zabiha Halal certified.",
     },
     {
       question: "Is Menemen the same as Shakshuka?",
@@ -777,7 +777,7 @@ const menemen: DishPageData = {
     {
       question: "Is Menemen available all day?",
       answer:
-        "Yes. While Menemen is traditionally a breakfast dish, our breakfast menu is available throughout the day at our Fremont Street location. Hours: Sunday-Thursday 10 AM to 2 AM, Friday-Saturday 10 AM to 5 AM.",
+        "No. We serve menemen with our breakfast menu daily from 10 AM to 2 PM at Fremont Street.",
     },
   ],
 
@@ -1084,7 +1084,7 @@ const suBorek: DishPageData = {
     {
       question: "Is Su Borek a breakfast food?",
       answer:
-        "Traditionally, yes — Su Borek is one of Turkey's most popular breakfast pastries. At Istanbul Mediterranean 2, it's available all day, making it perfect for breakfast, a snack, or an accompaniment to your meal.",
+        "Traditionally, yes — Su Borek is one of Turkey's most popular breakfast pastries. Try it with Turkish tea during breakfast, served daily from 10 AM to 2 PM.",
     },
   ],
 

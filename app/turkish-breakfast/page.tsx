@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Turkish Breakfast Las Vegas | Kahvalti at Istanbul Mediterranean 2",
     description:
-      "A centuries-old morning ritual, now in Downtown Las Vegas. Fresh cheeses, olives, honey, eggs, simit, and endless Turkish tea. Served daily from 10 AM at 505 Fremont Street.",
+      "A centuries-old morning ritual, now in Downtown Las Vegas. Fresh cheeses, olives, honey, eggs, simit, and endless Turkish tea. Served daily from 10 AM to 2 PM at 505 Fremont Street.",
     url: "https://www.istanbul2.com/turkish-breakfast",
     images: [
       {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Turkish Breakfast Las Vegas | Kahvalti at Istanbul Mediterranean 2",
     description:
-      "A centuries-old morning ritual, now in Downtown Las Vegas. Fresh cheeses, olives, honey, eggs, simit, and endless Turkish tea. Served daily from 10 AM at 505 Fremont Street.",
+      "A centuries-old morning ritual, now in Downtown Las Vegas. Fresh cheeses, olives, honey, eggs, simit, and endless Turkish tea. Served daily from 10 AM to 2 PM at 505 Fremont Street.",
     images: [
       "https://www.istanbul2.com/images/2026-march/breakfast/turkish-breakfast-spread.webp",
     ],
