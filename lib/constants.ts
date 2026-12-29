@@ -199,14 +199,14 @@ export const FEATURED_DISHES = [
   {
     name: "Lahmacun",
     description: "Paper-thin crispy dough with minced meat & herb blend",
-    price: "$12.95",
+    price: "$15.95",
     image: "/images/2026-march/food/lahmacun-closeup.webp",
     href: "/lahmacun",
   },
   {
-    name: "Turkish Breakfast",
+    name: "Turkish Breakfast Feast for 2",
     description: "Fresh cheeses, olives, honey, jams, eggs & baked breads",
-    price: "$24.95",
+    price: "$49.95",
     image: "/images/2026-march/breakfast/turkish-breakfast-spread.webp",
     href: "/turkish-breakfast",
   },

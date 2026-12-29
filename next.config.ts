@@ -26,6 +26,8 @@ const RENAMED_ITEM_SLUGS: Record<string, string> = {
   "beef-lamb-salad-bowl": "beef-lamb-doner-salad-bowl",
   "chicken-salad-bowl": "chicken-doner-salad-bowl",
   "mix-salad-bowl": "mixed-doner-salad-bowl",
+  "single-breakfast-plate": "turkish-breakfast-feast-for-2",
+  "double-breakfast-plate": "turkish-breakfast-feast-for-2",
   // Menu V6 renames
   "spinach-feta-pide": "spinach-cheese-pide",
   "istanbul-salad": "mediterranean-greek-salad",

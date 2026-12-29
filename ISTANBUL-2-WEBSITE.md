@@ -221,7 +221,7 @@ More spacious than our Strip location, with room to relax and enjoy the full Tur
 | Cheese Pide | Golden baked Turkish flatbread with melted cheese — crispy outside, soft inside, baked fresh | $14.95 |
 | Spinach & Feta Pide | Traditional Turkish flatbread topped with a savory mix of sauteed spinach and creamy feta cheese, baked fresh | $17.95 |
 | Sujuk & Cheese Pide | Turkish flatbread topped with spicy sujuk sausage and melted cheese, baked fresh | $17.95 |
-| Lahmacun | Flatbread with minced meat, tomatoes, peppers, herbs. Served with parsley, onion, lemon, baked fresh | $12.95 |
+| Lahmacun | Flatbread with minced meat, tomatoes, peppers, herbs. Served with parsley, onion, lemon, baked fresh | $15.95 |
 
 ---
 
@@ -259,8 +259,7 @@ More spacious than our Strip location, with room to relax and enjoy the full Tur
 
 | Item | Description | Price |
 |------|-------------|-------|
-| Single Breakfast Plate | Turkish breakfast with honey & clotted cream, choice of egg, breakfast sauce, olives, pastirma, ezine cheese, tomatoes, cucumbers and simit | $24.95 |
-| Double Breakfast Plate | Turkish breakfast spread, honey & cream, cheese, breakfast sauce, olives, pastirma, ezine cheese, tomatoes, cucumbers, simit, choice of 2 eggs and 1 borek | $44.95 |
+| Turkish Breakfast Feast for 2 | Turkish breakfast spread, honey & cream, cheese, breakfast sauce, olives, ezine cheese, tomatoes, cucumbers, simit, choice of 2 eggs and 1 borek | $49.95 |
 | Menemen | Sauteed tomatoes, green peppers, onions and eggs — Turkish breakfast classic with bread | $13.95 |
 | Sujuk & Eggs | Spicy Turkish beef sausage pan fried with eggs served with bread | $13.95 |
 | Sunny Egg | Perfectly cooked sunny side up eggs served with bread | $10.95 |

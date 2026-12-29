@@ -8,7 +8,7 @@ export const POPULAR_ITEMS = new Set([
   "Iskender",
   "Lahmacun",
   "Doner & Cheese Pide",
-  "Turkish Breakfast",
+  "Turkish Breakfast Feast for 2",
   "Baklava",
   "Falafel Lavash Wrap",
 ]);

@@ -27,7 +27,7 @@ export const MOST_ORDERED: HomeDish[] = [
   {
     name: "Lahmacun",
     description: "Paper-thin crust, spiced minced meat, parsley and lemon to roll.",
-    price: "$12.95",
+    price: "$15.95",
     image: "/images/2026-march/food/lahmacun-pide-spread.webp",
     href: "/lahmacun",
     tag: "New to Vegas",
@@ -47,10 +47,10 @@ export const MOST_ORDERED: HomeDish[] = [
     href: "/iskender-kebab",
   },
   {
-    name: "Double Breakfast Plate",
-    description: "Cheeses, olives, honey, jams, eggs and fresh bread. Turkish tea pairs well.",
-    price: "$44.95",
-    image: "/images/DOUBLE BREAKFAST PLATE.webp",
+    name: "Turkish Breakfast Feast for 2",
+    description: "Two eggs, Ezine cheese, olives, honey, kaymak, simit, börek and Turkish tea for two.",
+    price: "$49.95",
+    image: "/images/double-breakfast-plate.webp",
     href: "/turkish-breakfast",
     tag: "Serves two",
   },

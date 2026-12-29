@@ -177,7 +177,7 @@ const lahmacun: DishPageData = {
     {
       title: "Stone-Oven Fired at Fremont",
       content:
-        "At Istanbul Mediterranean 2, every lahmacun is prepared fresh to order. The dough is rolled by hand to translucent thinness, topped with our seasoned meat blend, and fired at high heat until the edges curl and crisp. It arrives at your table within minutes — the way it's meant to be eaten.\n\nServed with a plate of fresh parsley, onion, and lemon wedges, our lahmacun at $12.95 is one of the best values on Fremont Street. Pair it with a cup of Turkish tea for the complete experience.",
+        "At Istanbul Mediterranean 2, every lahmacun is prepared fresh to order. The dough is rolled by hand to translucent thinness, topped with our seasoned meat blend, and fired at high heat until the edges curl and crisp. It arrives at your table within minutes — the way it's meant to be eaten.\n\nServed with a plate of fresh parsley, onion, and lemon wedges, our lahmacun at $15.95 is one of the best values on Fremont Street. Pair it with a cup of Turkish tea for the complete experience.",
       image: "/images/fremont/chef-lahmacun-oven.png",
       imageAlt: "Chef preparing Lahmacun in the stone oven at Istanbul Mediterranean 2",
     },
@@ -192,7 +192,7 @@ const lahmacun: DishPageData = {
           name: "Lahmacun",
           description:
             "Crispy, stone oven thin crust topped with spiced minced meat. Served with fresh parsley, sumac onions and lemon wedge",
-          price: "$12.95",
+          price: "$15.95",
         },
       ],
     },
@@ -254,7 +254,7 @@ const lahmacun: DishPageData = {
       {
         name: "Lahmacun",
         description: "Flatbread with minced meat, tomatoes, peppers, herbs. Served with parsley, onion, lemon",
-        price: "12.95",
+        price: "15.95",
       },
     ],
     faq: [
@@ -436,7 +436,7 @@ const pide: DishPageData = {
         { name: "Spinach & Cheese Pide", description: "Turkish flatbread topped with sauteed spinach and creamy cheese, baked fresh", price: "$19.95" },
         { name: "Sujuk & Cheese Pide", description: "Turkish flatbread topped with spicy sujuk sausage and melted cheese", price: "$19.95" },
         { name: "Doner & Cheese Pide", description: "Fan favorite — beef & lamb doner and melted cheese, baked fresh", price: "$19.95" },
-        { name: "Lahmacun", description: "Paper-thin flatbread with minced meat, tomatoes, peppers, herbs", price: "$12.95" },
+        { name: "Lahmacun", description: "Paper-thin flatbread with minced meat, tomatoes, peppers, herbs", price: "$15.95" },
       ],
     },
   ],
@@ -752,7 +752,7 @@ const menemen: DishPageData = {
       items: [
         { name: "Menemen", description: "Softly scrambled eggs simmered with tomatoes, green peppers, onions and olive oil, served with freshly baked bread", price: "$14.95" },
         { name: "Sujuk & Eggs", description: "Spiced Turkish beef sausage fried with 3 sunny-side-up eggs, served in a skillet with freshly baked bread", price: "$14.95" },
-        { name: "Single Breakfast Plate", description: "Full Turkish breakfast — honey, cream, eggs, olives, pastirma, cheese, simit", price: "$24.95" },
+        { name: "Turkish Breakfast Feast for 2", description: "Two eggs, Ezine cheese, olives, honey, kaymak, simit, börek and Turkish tea for two", price: "$49.95" },
         { name: "Spinach Cheese Omelet", description: "Three fluffy eggs folded with fresh spinach and melted cheese, served with freshly baked bread", price: "$14.95" },
       ],
     },
