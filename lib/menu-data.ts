@@ -240,8 +240,8 @@ export const MENU_CATEGORIES: MenuCategory[] = [
       {
         name: "Lahmacun",
         description:
-          "Crispy, stone oven thin crust topped with a savory, spiced blend of minced meat. Served traditional style with fresh parsley, sumac onions and lemon wedge for rolling",
-        price: "$12.95",
+          "Great appetizer for sharing. Thin, crispy flatbread baked in a stone oven with spiced minced meat, served with fresh parsley, sumac onions and lemon.",
+        price: "$15.95",
         image: "/images/LAHMACUN.webp",
       },
       {
@@ -398,21 +398,14 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     id: "breakfast",
     title: "Breakfast",
     subtitle:
-      "Breakfast flavors from the Mediterranean — served 10 AM to 2 PM, exclusive to the Fremont location",
+      "Served daily from 10 AM to 2 PM at Fremont. Breakfast for one? Build your own with individual egg dishes and breakfast pastries.",
     image: "/images/2026-march/breakfast/turkish-breakfast-spread.webp",
     items: [
       {
-        name: "Single Breakfast Plate",
+        name: "Turkish Breakfast Feast for 2",
         description:
-          "A classic Turkish breakfast featuring your choice of eggs, olives, pastirma, Ezine cheese, kaymak & honey, tomatoes, cucumbers, jam, Nutella, acuka breakfast spread, freshly baked bread, simit, and a personal tea thermos",
-        price: "$24.95",
-        image: "/images/single-breakfast-plate.webp",
-      },
-      {
-        name: "Double Breakfast Plate",
-        description:
-          "A classic Turkish breakfast for two featuring 2 eggs, olives, pastirma, Ezine cheese, kaymak & honey, tomatoes, cucumbers, jam, Nutella, acuka, fresh borek, freshly baked bread, simit, and a tea thermos for two",
-        price: "$44.95",
+          "A classic Turkish breakfast for two featuring 2 eggs, olives, Ezine cheese, kaymak & honey, tomatoes, cucumbers, jam, Nutella, acuka, fresh borek, freshly baked bread, simit, and a tea thermos for two",
+        price: "$49.95",
         image: "/images/double-breakfast-plate.webp",
       },
       {

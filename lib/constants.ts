@@ -159,7 +159,7 @@ export const FAQ_ITEMS = [
   {
     question: "Do you serve Turkish breakfast every day?",
     answer:
-      "Yes — Kahvalti (Turkish breakfast) is served every day starting at 10 AM. It's a traditional spread of fresh cheeses, olives, honey, jams, eggs, simit bread, and endless Turkish tea. Perfect for a slow morning or weekend brunch.",
+      "Yes — Kahvalti (Turkish breakfast) is served every day from 10 AM to 2 PM. It's a traditional spread of fresh cheeses, olives, honey, jams, eggs, simit bread, and endless Turkish tea. Perfect for a slow morning or weekend brunch.",
   },
   {
     question: "Do you have vegetarian options?",
@@ -198,15 +198,15 @@ export const FEATURED_DISHES = [
   },
   {
     name: "Lahmacun",
-    description: "Paper-thin crispy dough with minced meat & herb blend",
-    price: "$12.95",
+    description: "A shareable appetizer of thin, crispy flatbread with minced meat and herbs",
+    price: "$15.95",
     image: "/images/2026-march/food/lahmacun-closeup.webp",
     href: "/lahmacun",
   },
   {
-    name: "Turkish Breakfast",
+    name: "Turkish Breakfast Feast for 2",
     description: "Fresh cheeses, olives, honey, jams, eggs & baked breads",
-    price: "$24.95",
+    price: "$49.95",
     image: "/images/2026-march/breakfast/turkish-breakfast-spread.webp",
     href: "/turkish-breakfast",
   },
