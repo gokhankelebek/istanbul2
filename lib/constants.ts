@@ -192,7 +192,7 @@ export const FEATURED_DISHES = [
   {
     name: "Iskender Kebab",
     description: "Sliced doner over pita with tomato sauce, yoghurt & butter",
-    price: "$26.95",
+    price: "$29.95",
     image: "/images/iskender-kebab.webp",
     href: "/iskender-kebab",
   },

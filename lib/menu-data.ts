@@ -347,14 +347,14 @@ export const MENU_CATEGORIES: MenuCategory[] = [
         name: "Iskender Kebab",
         description:
           "Sliced doner kebab over pita, topped with tomato sauce, yoghurt and melted butter",
-        price: "$26.95",
+        price: "$29.95",
         image: "/images/iskender-kebab.webp",
       },
       {
         name: "Beyti Doner Kebab",
         description:
           "Seasoned doner wrapped in warm lavash, grilled and sliced, served over smoky babaganoush and topped with rich tomato sauce and melted butter",
-        price: "$26.95",
+        price: "$29.95",
         image: "/images/beyti-doner-kebab.webp",
       },
       {
@@ -375,7 +375,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
         name: "Lahmacun Doner",
         description:
           "Fresh baked lahmacun filled with red cabbage, onion, lettuce and tzatziki sauce, with beef & lamb doner",
-        price: "$21.95",
+        price: "$23.95",
         image: "/images/lahmacun-doner.webp",
       },
       {

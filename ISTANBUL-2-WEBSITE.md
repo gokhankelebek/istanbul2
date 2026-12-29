@@ -247,8 +247,9 @@ More spacious than our Strip location, with room to relax and enjoy the full Tur
 
 | Item | Description | Price |
 |------|-------------|-------|
-| Iskender Kebab | Sliced doner kebab over pita, topped with tomato sauce, yoghurt and melted butter | $26.95 |
-| Beyti Doner Kebab | Seasoned doner wrapped in lavash, grilled, sliced and topped with tomato sauce and yoghurt | $26.95 |
+| Iskender Kebab | Sliced doner kebab over pita, topped with tomato sauce, yoghurt and melted butter | $29.95 |
+| Beyti Doner Kebab | Seasoned doner wrapped in lavash, grilled, sliced and topped with tomato sauce and yoghurt | $29.95 |
+| Lahmacun Doner | Fresh baked lahmacun filled with beef & lamb doner, red cabbage, onion, lettuce and tzatziki | $23.95 |
 | Doner Box | Sliced doner served over crispy fries with lettuce, tomatoes and sumac onions and signature house and white sauce (add feta $1) | $16.95 |
 | Istanbul Salad | Arugula, olives & cherry tomatoes, onions, ezine cheese with pomegranate dressing | $14.95 |
 | Doner & Cheese Pide | A fan favorite Turkish flatbread topped with our beef & lamb doner and melted cheese, baked fresh | $19.95 |

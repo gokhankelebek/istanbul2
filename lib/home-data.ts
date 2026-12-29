@@ -42,7 +42,7 @@ export const MOST_ORDERED: HomeDish[] = [
   {
     name: "Iskender Kebab",
     description: "Döner over pita with tomato butter sauce and yogurt.",
-    price: "$26.95",
+    price: "$29.95",
     image: "/images/2026-march/food/iskender-plate.webp",
     href: "/iskender-kebab",
   },
