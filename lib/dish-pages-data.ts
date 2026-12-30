@@ -307,7 +307,7 @@ const iskender: DishPageData = {
     {
       title: "Our Iskender Experience",
       content:
-        "At Istanbul Mediterranean 2, our Iskender Kebab ($26.95) is prepared with care that honors the original. We slice our fresh beef and lamb doner over warm, oven-baked pide bread, top it with our house tomato sauce, add a generous swirl of thick yoghurt, and finish with melted butter.\n\nEvery element matters — the quality of the doner, the freshness of the bread, the balance of tang from the yoghurt against the richness of the butter. It's a dish that rewards every bite, and it's one of the most-ordered items at our Fremont location.",
+        "At Istanbul Mediterranean 2, our Iskender Kebab ($29.95) is prepared with care that honors the original. We slice our fresh beef and lamb doner over warm, oven-baked pide bread, top it with our house tomato sauce, add a generous swirl of thick yoghurt, and finish with melted butter.\n\nEvery element matters — the quality of the doner, the freshness of the bread, the balance of tang from the yoghurt against the richness of the butter. It's a dish that rewards every bite, and it's one of the most-ordered items at our Fremont location.",
       image: "/images/2026-march/food/iskender-hummus-table.webp",
       imageAlt: "Iskender Kebab table setting with sides at Istanbul Mediterranean 2",
     },
@@ -321,12 +321,12 @@ const iskender: DishPageData = {
         {
           name: "Iskender Kebab",
           description: "Sliced doner kebab over pita, topped with tomato sauce, yoghurt and melted butter",
-          price: "$26.95",
+          price: "$29.95",
         },
         {
           name: "Beyti Doner Kebab",
           description: "Seasoned doner wrapped in warm lavash, grilled and sliced, served over smoky babaganoush with tomato sauce and melted butter",
-          price: "$26.95",
+          price: "$29.95",
         },
         {
           name: "Doner Box",
@@ -346,7 +346,7 @@ const iskender: DishPageData = {
     {
       question: "Where can I get Iskender Kebab in Las Vegas?",
       answer:
-        "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Iskender Kebab for $26.95. We prepare it daily with freshly sliced beef and lamb doner, house tomato sauce, yoghurt, and melted butter over warm pide bread. 100% Zabiha Halal certified.",
+        "Istanbul Mediterranean 2 at 505 Fremont Street serves authentic Iskender Kebab for $29.95. We prepare it daily with freshly sliced beef and lamb doner, house tomato sauce, yoghurt, and melted butter over warm pide bread. 100% Zabiha Halal certified.",
     },
     {
       question: "How is Iskender different from regular doner?",
@@ -368,8 +368,8 @@ const iskender: DishPageData = {
     pageDescription: "Authentic Iskender Kebab in Downtown Las Vegas at 505 Fremont Street. 100% Halal.",
     menuSectionName: "Istanbul Specials",
     menuItems: [
-      { name: "Iskender Kebab", description: "Sliced doner kebab over pita, topped with tomato sauce, yoghurt and melted butter", price: "26.95" },
-      { name: "Beyti Doner Kebab", description: "Seasoned doner wrapped in lavash, grilled, sliced and topped with tomato sauce and yoghurt", price: "26.95" },
+      { name: "Iskender Kebab", description: "Sliced doner kebab over pita, topped with tomato sauce, yoghurt and melted butter", price: "29.95" },
+      { name: "Beyti Doner Kebab", description: "Seasoned doner wrapped in lavash, grilled, sliced and topped with tomato sauce and yoghurt", price: "29.95" },
     ],
     faq: [
       { question: "What is Iskender Kebab?", answer: "Iskender Kebab features thinly sliced doner over warm pide bread, topped with tomato sauce, yoghurt, and melted butter. Created in 1860s Bursa." },
